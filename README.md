@@ -20,3 +20,7 @@ This project was completed as part of Springboard's Data Analytics Career Track.
 
 ## Project Outcome
 Developed an eight-page Power BI report to communicate findings and provide insights into customer activity and product performance.
+
+## Power BI Report
+
+[View the Full Chemical Industry Market Analysis (PDF)](Chemical%20Industry%20Market%20Analysis.pdf)
